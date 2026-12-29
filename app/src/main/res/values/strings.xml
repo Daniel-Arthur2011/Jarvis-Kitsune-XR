@@ -1,3 +1,21 @@
 <resources>
     <string name="app_name">Kitsune XR</string>
+    <string name="cd_kitsune_logo">Logotipo Kitsune XR</string>
+    <string name="cd_back">Voltar</string>
+    <string name="cd_close">Fechar</string>
+    <string name="cd_minimize">Minimizar</string>
+    <string name="cd_maximize">Maximizar</string>
+    <string name="cd_flashlight">Alternar lanterna</string>
+    <string name="cd_switch_camera">Alternar câmera</string>
+    <string name="cd_voice_command">Falar com JARVIS</string>
+    <string name="cd_send_message">Enviar mensagem</string>
+    <string name="cd_favorite">Favoritar</string>
+    <string name="cd_refresh">Atualizar página</string>
+    <string name="cd_forward">Avançar página</string>
+    <string name="cd_home_menu">Menu principal</string>
+    <string name="disclaimer_vr_split">Visualização duplicada para VR Box (sem estereoscopia real de duas câmeras).</string>
+    <string name="disclaimer_fake_gyro">Estimativa experimental via câmera (fluxo óptico). Pode apresentar deriva e não substitui giroscópio físico ou 6DoF.</string>
+    <string name="disclaimer_wall_sensor">Estimativa monocular experimental. NÃO mede distância exata e NÃO substitui sistemas de segurança.</string>
+    <string name="disclaimer_external_apps">Por restrição do Android, aplicativos externos abrem fora da janela virtual com retorno rápido ao Kitsune XR.</string>
+    <string name="disclaimer_zip_update">Apenas validação segura de manifesto e estrutura ZIP. Nenhum código ou script arbitrário é executado.</string>
 </resources>
