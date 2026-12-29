@@ -1,0 +1,6 @@
+{
+  "name": "Kitsune XR",
+  "description": "Sistema Android futurista de realidade mista e VR Box com hand tracking experimental, passthrough CameraX, assistente JARVIS com Gemini, navegador integrado, launcher de apps, modo combate, controles e utilitários otimizados para dispositivos de entrada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
